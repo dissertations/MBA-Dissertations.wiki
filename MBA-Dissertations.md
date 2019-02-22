@@ -2,8 +2,6 @@
 
 At study-aids.co.uk we are proud to offer a vast collection of business dissertation titles. Below you will find a great range of business dissertation titles for you to purchase. These business management dissertations are here to help inspire you in creating your own business dissertation title. Our sample business management and MBA dissertations will prove helpful in formulating your own dissertation topic, objectives, literature review, methodology and analyses. Our sample business dissertations are an ideal tool for any student struggling to start their own business dissertation. Business Management is an essential part of any organisation and there are many components of business management. By browsing our collection of business dissertation titles, you will get ideas for your business dissertation through the following business subjects: Global Business, Business Strategy, Corporate Social Responsibility, Change Management, Project Management, Organisational Behaviour, Leadership, Globalisation, Strategic Management, Entrepreneurship, Technology and Innovation Management. Click the relevant link to open a synopsis of our Business Management dissertations. All dissertations are made available at the fixed price of £55, which represents outstanding value for money.
 
-[MBA Dissertations](http://www.study-aids.co.uk/busman/busman.html)
-[Management Dissertations](http://www.study-aids.co.uk/busman/busman2.html)
-[Business Dissertations](http://www.study-aids.co.uk/busman/busman3.html)
+[MBA Dissertations](http://www.study-aids.co.uk/busman/busman.html) | [Management Dissertations](http://www.study-aids.co.uk/busman/busman2.html) | [Business Dissertations](http://www.study-aids.co.uk/busman/busman3.html)
 
 ![MBA Dissertations](http://www.study-aids.co.uk/images/Business_Management_Dissertations.JPG)
